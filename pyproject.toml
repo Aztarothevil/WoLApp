@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wol-client"
+version = "0.1.0"
+description = "Cliente Wake-on-LAN (WoL) en Python para enviar magic packets."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+wol = "wol_client.cli:main"
+wol-gui = "wol_client.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
